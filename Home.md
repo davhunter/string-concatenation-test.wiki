@@ -6,3 +6,7 @@ The code simply concatenates a hard-coded string, over and over, using one of th
 
 # JavaDoc
 The project takes advantage of the **APIviz** library for creating JavaDoc documentation, so that UML class diagrams can be included. For this reason, [Graphviz](http://www.graphviz.org/) is also required to properly generate the JavaDoc documentation.
+
+JavaDoc can be generated using Maven's JavaDoc capability:
+
+    mvn javadoc:javadoc
