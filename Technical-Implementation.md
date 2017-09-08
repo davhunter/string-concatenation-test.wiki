@@ -2,7 +2,7 @@
 The application leverages a CDM, implemented as Java POJO objects. The `@JsonAutoDetect` annotation is used for serialization and deserialization to JSON; the older, `org.codehaus.jackson.annotate.JsonAutoDetect` version of the annotation is used, since it seems to work better in the context of Anypoint.
 
 # Transformers
-The actual test being performed is done at the Java level, since this is the point of this test. Therefore, the actual work of concatenating the strings is done in Java Transformers, rather than using MuleSoft's DataWeave Transformation Language.
+The actual test being performed is done at the Java level, since this is the point of this test. Therefore, the actual work of concatenating the strings is done in Java Transformers, rather than using MuleSoft's DataWeave Transformation Language. (A DTL transformation has also been implemented, but shouldn't be used, as the performance often crashes the embedded MuleSoft Runtime.)
 
 The final transformation from the `/testDriver` API is also implemented as a Java Transformer, since it makes heavy use of the **Apache Commons Math** library.
 
