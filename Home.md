@@ -5,3 +5,6 @@ The code simply concatenates a hard-coded string, over and over, using one of th
 2. The `/testDriver` API, which executes the `/test` API 1,000 times (actual number included in a property file), and accumulates statistics on how long the test took to run. The `/testDriver` API takes in the same URL parameters as the `/test` API, and passes them on accordingly.
 
 JavaDoc for the Java parts of the implementation can be found [here](https://davhunter.github.io/string-concatenation-test/apidocs/).
+
+# DataWeave
+The API also supports string concatenation via a DataWeave recursive function. However, the performance is so bad, compared to the other methods, that the embedded Anypoint Runtime often crashes.
